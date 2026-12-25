@@ -13,9 +13,9 @@ export default function Hero() {
           <h4 className="text-[#262422] mt-14 mb-2">
             <span className="block md:text-3xl font-semibold leading-tight sm:text-2xl">Halo, saya</span>
           </h4>
-          <h1 className=" font-display text-[#C86D51] font-bold leading-tight text-6xl sm:text-6xl md:text-7xl lg:text-7xl">AKBAR</h1>
+          <h1 className=" font-display text-[#C86D51] font-bold leading-tight text-6xl sm:text-6xl md:text-8xl lg:text-8xl">AKBAR</h1>
 
-          <p className="mt-6 max-w-xs text-sm text-[#262422] sm:text-base">Desainer Editorial • Digital Artist </p>
+          <p className="max-w-xs text-sm text-[#262422] sm:text-base">Desainer Editorial • Digital Artist </p>
         </div>
 
         {/* Gambar*/}

@@ -31,7 +31,10 @@ export default function Work() {
             {/* Grid gambar */}
             <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
               <div className="mx-auto w-[80%] overflow-hidden  transition hover:-translate-y-1 hover:shadow-xl">
-                <Image src="/images/poster-rommel.webp" alt="Poster Erwin Rommel" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+                <Image src="/images/rommel-1.webp" alt="Poster Erwin Rommel" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+              </div>
+              <div className="mx-auto w-[80%] overflow-hidden  transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src="/images/rommel-2.webp" alt="Katalog Erwin Rommel" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
               </div>
             </div>
           </article>
@@ -47,7 +50,7 @@ export default function Work() {
               <ul className="font-light mt-6 space-y-3">
                 <li className="flex items-center justify-center gap-3 md:justify-start">
                   <span className="h-1 w-1 shrink-0 rounded-full bg-[#262422]" />
-                  <span className="text-[#262422]">Infografik</span>
+                  <span className="text-[#262422]">Infografik statis</span>
                 </li>
                 <li className="flex items-center justify-center gap-3 md:justify-start">
                   <span className="h-1 w-1 shrink-0 rounded-full bg-[#262422]" />
@@ -92,12 +95,26 @@ export default function Work() {
 
             {/* Grid gambar */}
             <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
+              {/* Interaktif 1 */}
               <div className="mx-auto w-[80%] overflow-hidden  transition hover:-translate-y-1 hover:shadow-xl">
-                <Image src="/images/interaktif-1.webp" alt="epub-1" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+                <Image src="/images/interaktif-1-1.webp" alt="epub-1-1" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+              </div>
+              <div className="mx-auto w-[80%] overflow-hidden  transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src="/images/interaktif-1-2.webp" alt="epub-1-2" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
               </div>
 
+              {/* Interaktif 2 */}
               <div className="mx-auto w-[80%] overflow-hidden transition hover:-translate-y-1 hover:shadow-xl">
-                <Image src="/images/interaktif-2.webp" alt="epub-2" width={1600} height={1200} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+                <Image src="/images/interaktif-2-1.webp" alt="epub-2-1" width={1600} height={1200} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+              </div>
+              <div className="mx-auto w-[80%] overflow-hidden transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src="/images/interaktif-2-2.webp" alt="epub-2-2" width={1600} height={1200} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+              </div>
+              <div className="mx-auto w-[80%] overflow-hidden transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src="/images/interaktif-2-3.webp" alt="epub-2-3" width={1600} height={1200} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+              </div>
+              <div className="mx-auto w-[80%] overflow-hidden transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src="/images/interaktif-2-4.webp" alt="epub-2-4" width={1600} height={1200} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
               </div>
             </div>
           </article>
