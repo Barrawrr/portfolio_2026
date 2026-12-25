@@ -36,7 +36,7 @@ export default function Contact() {
           {/* Kanan */}
           <div className="order-1 md:order-2 mx-auto w-80 max-w-full overflow-hidden md:mx-auto">
             <div className="relative aspect-4/5 p-3 pb-6">
-              <Image src="/images/profil.JPG" alt="Foto Akbar" fill sizes="256px" className="object-cover" />
+              <Image src="/images/pas.webp" alt="Foto-Akbar" fill sizes="256px" className="object-cover" />
             </div>
           </div>
         </div>

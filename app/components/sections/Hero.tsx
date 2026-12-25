@@ -21,7 +21,7 @@ export default function Hero() {
         {/* Gambar*/}
         <div className="group mx-auto w-48 sm:w-56 md:w-full md:max-w-xs">
           <div className="overflow-hidden shadow-md transition duration-300 group-hover:-translate-y-2 group-hover:shadow-2xl">
-            <Image src="/images/profil.JPG" alt="hero-profile" width={600} height={750} priority className="h-auto w-full object-cover transition duration-500 group-hover:scale-105" />
+            <Image src="/images/pas.webp" alt="hero-profile" width={600} height={750} priority className="h-auto w-full object-cover transition duration-500 group-hover:scale-105" />
           </div>
         </div>
       </div>
