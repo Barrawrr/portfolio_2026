@@ -31,7 +31,7 @@ export default function Work() {
             {/* Grid gambar */}
             <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
               <div className="mx-auto w-[80%] overflow-hidden  transition hover:-translate-y-1 hover:shadow-xl">
-                <Image src="/images/poster-rommel.JPG" alt="Poster Erwin Rommel" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+                <Image src="/images/poster-rommel.webp" alt="Poster Erwin Rommel" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
               </div>
             </div>
           </article>
