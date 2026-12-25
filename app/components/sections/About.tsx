@@ -13,11 +13,9 @@ export default function About() {
         <div className="mt-10 grid items-start gap-24 md:grid-cols-[20rem_1fr]">
           {/* Kolom gambar */}
           <div className="mx-auto w-80 max-w-full overflow-hidden md:mx-0">
-            <div className="overflow-hidden rounded-lg border-2 border-[#262422] bg-white shadow-[6px_6px_0_0_rgba(30,41,59,0.25)]">
-              <div className="p-3 pb-6">
-                <div className="relative aspect-4/5 bg-white ">
-                  <Image src="/images/gbk.webp" alt="Aboutsection" fill sizes="256px" className="object-cover object-[70%]" />
-                </div>
+            <div className="overflow-hidden rounded-lg border-7 border-[#C86D51] bg-white shadow-[6px_6px_0_0_rgba(30,41,59,0.25)]">
+              <div className="relative aspect-4/5 bg-white ">
+                <Image src="/images/gbk.webp" alt="Aboutsection" fill sizes="256px" className="object-cover object-[70%]" />
               </div>
             </div>
           </div>
