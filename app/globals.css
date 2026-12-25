@@ -31,3 +31,36 @@ html {
     background-size: 28px 28px;
   }
 }
+
+/* Pets */
+@keyframes walk {
+  0% {
+    left: 0;
+    transform: translateX(0) scaleX(1);
+  }
+  49.9% {
+    left: 100%;
+    transform: translateX(-100%) scaleX(1);
+  }
+  50% {
+    left: 100%;
+    transform: translateX(-100%) scaleX(-1); /* Muter balik di ujung kanan */
+  }
+  99.9% {
+    left: 0;
+    transform: translateX(0) scaleX(-1);
+  }
+  100% {
+    left: 0;
+    transform: translateX(0) scaleX(1); /* Muter balik di ujung kiri */
+  }
+}
+
+.animate-walk {
+  animation: walk 15s linear infinite;
+  @media (min-width: 768px) {
+    .animate-walk {
+      animation: walk 10s linear infinite;
+    }
+  }
+}

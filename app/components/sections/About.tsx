@@ -1,12 +1,15 @@
 import Image from "next/image";
 import Chip from "@/app/components/ui/Chip";
 import SectionFooter from "@/app/components/sections/SectionFooter";
+import PixelPet from "@/app/components/ui/PixelPet";
 
 const tags = ["Editorial Design", "Visual Story", "Digital Imaging"];
 
 export default function About() {
   return (
     <section id="about" className="scroll-mt-6 px-6 pt-20">
+      {" "}
+      <PixelPet src="/images/pets/rubah-jalan.gif" alt="rubah-piksel" />
       <div className="mx-auto max-w-6xl">
         <h2 className=" font-display text-[#C86D51] text-center text-4xl font-bold tracking-wide sm:text-5xl md:text-left">Tentang Saya</h2>
 

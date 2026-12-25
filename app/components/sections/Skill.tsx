@@ -1,5 +1,6 @@
 import Chip from "@/app/components/ui/Chip";
 import SectionFooter from "@/app/components/sections/SectionFooter";
+import PixelPet from "@/app/components/ui/PixelPet";
 
 const skills = [
   {
@@ -41,6 +42,8 @@ function Group({ title, items }: { title: string; items: string[] }) {
 export default function Skill() {
   return (
     <section id="skill" className="scroll-mt-6  px-6 pt-20 flex flex-col">
+      {" "}
+      <PixelPet src="/images/pets/rubah-jalan.gif" alt="rubah-piksel" />
       <div className="mx-auto max-w-6xl">
         <h2 className="font-display text-3xl font-bold text-[#C86D51] text-center sm:text-5xl md:text-left">
           Keahlian <span className="text-[#262422]">+</span> Alat

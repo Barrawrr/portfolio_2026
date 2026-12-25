@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Arrow from "@/app/components/ui/Arrow";
 
 import SectionFooter from "@/app/components/sections/SectionFooter";
 
@@ -25,6 +26,7 @@ export default function Hero() {
           </div>
         </div>
       </div>
+      <Arrow />
       {/* Footer*/}
       <SectionFooter centerText="Jakarta, Indonesia" rightText="01" />
     </section>

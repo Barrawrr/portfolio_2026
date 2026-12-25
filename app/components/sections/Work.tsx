@@ -1,9 +1,12 @@
 import Image from "next/image";
 import SectionFooter from "@/app/components/sections/SectionFooter";
+import PixelPet from "@/app/components/ui/PixelPet";
 
 export default function Work() {
   return (
     <section id="work" className="scroll-mt-20 px-6 py-20 flex flex-col">
+      {" "}
+      <PixelPet src="/images/pets/rubah-jalan.gif" alt="rubah-piksel" />
       <div className="mx-auto max-w-6xl">
         <h2 className="font-display text-center text-3xl font-bold text-[#C86D51] sm:text-5xl md:text-left">Karya</h2>
 
@@ -14,7 +17,7 @@ export default function Work() {
             <div className="text-center md:text-left">
               <h3 className="text-3xl font-bold ">Erwin Rommel: The Desert Fox</h3>
               <p className="font-semibold mt-2 text-[#262422]">[Project Mata Kuliah]</p>
-              <p className="mx-auto mt-5 max-w-md text-[#262422] md:mx-0">Personal branding tokoh dengan pengaruh kuat dari sisi nilai maupun sejarah kehidupannya.</p>
+              <p className="mx-auto mt-5 max-w-md text-[#262422] md:mx-0">Personal branding tokoh berpengaruh ditinjau dari aspek nilai, pengaruh, maupun sejarah kehidupannya.</p>
 
               <ul className="font-light mt-6 space-y-3">
                 <li className="flex items-center justify-center gap-3 md:justify-start">
@@ -207,7 +210,27 @@ export default function Work() {
             </div>
           </article>
 
-          {/* Karya 6: Poster Literasi */}
+          {/* Karya 6: Artikel */}
+          <article className="text-[#262422] grid items-start gap-10 md:grid-cols-2 md:gap-14">
+            {/* Teks */}
+            <div className="text-center md:text-left">
+              <h3 className="text-3xl font-bold ">Artikel: Kajian Sejarah Desain pada Objek di kota Jakarta</h3>
+              <p className="font-semibold mt-2 text-[#262422]">[Project Mata Kuliah]</p>
+              <p className="mx-auto mt-5 max-w-md text-[#262422] md:mx-0">Kajian identifikasi aliran desain pada objek JPOS Pinisi, Karet Sudirman, Jakarta.</p>
+            </div>
+
+            {/* Grid gambar */}
+            <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
+              <div className="mx-auto w-[80%] overflow-hidden  transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src="/images/artikel-1-1.webp" alt="artikel-1-1" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+              </div>
+              <div className="mx-auto w-[80%] overflow-hidden  transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src="/images/artikel-1-2.webp" alt="artikel-1-2" width={1200} height={1500} sizes="(min-width: 768px) 25vw, 100vw" className="h-auto w-full object-contain" />
+              </div>
+            </div>
+          </article>
+
+          {/* Karya 7: Poster Literasi */}
           <article className="text-[#262422] grid items-start gap-10 md:grid-cols-2 md:gap-14">
             {/* Teks */}
             <div className="text-center md:text-left">
