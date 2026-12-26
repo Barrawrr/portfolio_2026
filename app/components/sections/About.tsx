@@ -60,7 +60,7 @@ export default function About() {
                 <time dateTime="2026-12" className="whitespace-nowrap tabular-nums text-neutral-500">
                   Agustus, 2026
                 </time>
-                <span className="text-[#262422]">Input data entry Gramedia</span>
+                <span className="text-[#262422]">Input data entry warehouse store Cakung</span>
               </li>
             </ul>
 
