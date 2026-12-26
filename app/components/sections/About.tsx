@@ -1,26 +1,28 @@
 import Image from "next/image";
 import Chip from "@/app/components/ui/Chip";
 import SectionFooter from "@/app/components/sections/SectionFooter";
-import PixelPet from "@/app/components/ui/PixelPet";
+import { Reveal } from "@/app/components/Reveal";
 
 const tags = ["Editorial Design", "Visual Story", "Digital Imaging"];
 
 export default function About() {
   return (
     <section id="about" className="scroll-mt-6 px-6 pt-20">
-      {" "}
-      <PixelPet src="/images/pets/rubah-jalan.gif" alt="rubah-piksel" />
       <div className="mx-auto max-w-6xl">
-        <h2 className=" font-display text-[#C86D51] text-center text-4xl font-bold tracking-wide sm:text-5xl md:text-left">Tentang Saya</h2>
+        <Reveal direction="up" delay={0} duration={700}>
+          <h2 className=" font-display text-[#C86D51] text-center text-4xl font-bold tracking-wide sm:text-5xl md:text-left">Tentang Saya</h2>
+        </Reveal>
 
         <div className="mt-10 grid items-start gap-24 md:grid-cols-[20rem_1fr]">
           {/* Kolom gambar */}
           <div className="mx-auto w-80 max-w-full overflow-hidden md:mx-0">
-            <div className="overflow-hidden rounded-lg border-7 border-[#C86D51] bg-white shadow-[6px_6px_0_0_rgba(30,41,59,0.25)]">
-              <div className="relative aspect-4/5 bg-white ">
-                <Image src="/images/gbk.webp" alt="Aboutsection" fill sizes="256px" className="object-cover object-[70%]" />
+            <Reveal direction="left" delay={0} duration={1000}>
+              <div className="overflow-hidden rounded-lg border-7 border-[#262422] bg-white shadow-[6px_6px_0_0_rgba(30,41,59,0.25)]">
+                <div className="relative aspect-4/5 bg-white ">
+                  <Image src="/images/gbk.webp" alt="Aboutsection" fill sizes="256px" className="object-cover object-[70%]" />
+                </div>
               </div>
-            </div>
+            </Reveal>
           </div>
           {/* Kolom teks */}
           <div className="text-center md:text-left">
@@ -56,9 +58,9 @@ export default function About() {
             <ul className="mt-2 flex flex-col items-center gap-2.5 text-sm md:items-start md:text-left md:text-base">
               <li className="grid grid-cols-[auto_1fr] items-baseline gap-x-4">
                 <time dateTime="2026-12" className="whitespace-nowrap tabular-nums text-neutral-500">
-                  September, 2026
+                  Agustus, 2026
                 </time>
-                <span className="text-[#262422]">Loading pameran Semesta Buku</span>
+                <span className="text-[#262422]">Input data entry Gramedia</span>
               </li>
             </ul>
 

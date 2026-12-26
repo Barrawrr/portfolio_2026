@@ -1,11 +1,11 @@
 import Chip from "@/app/components/ui/Chip";
 import SectionFooter from "@/app/components/sections/SectionFooter";
-import PixelPet from "@/app/components/ui/PixelPet";
+import { Reveal } from "@/app/components/Reveal";
 
 const skills = [
   {
     title: "Desain",
-    items: ["Identity Brand", "Editorial", "Poster", "Packaging"],
+    items: ["Identitas Brand", "Editorial", "Poster", "Kemasan"],
   },
   {
     title: "Produksi",
@@ -42,12 +42,12 @@ function Group({ title, items }: { title: string; items: string[] }) {
 export default function Skill() {
   return (
     <section id="skill" className="scroll-mt-6  px-6 pt-20 flex flex-col">
-      {" "}
-      <PixelPet src="/images/pets/rubah-jalan.gif" alt="rubah-piksel" />
       <div className="mx-auto max-w-6xl">
-        <h2 className="font-display text-3xl font-bold text-[#C86D51] text-center sm:text-5xl md:text-left">
-          Keahlian <span className="text-[#262422]">+</span> Alat
-        </h2>
+        <Reveal direction="up" delay={0} duration={700}>
+          <h2 className="font-display text-3xl font-bold text-[#C86D51] text-center sm:text-5xl md:text-left">
+            Keahlian <span className="text-[#262422]">+</span> Alat
+          </h2>
+        </Reveal>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-14">
           {/* Kiri */}

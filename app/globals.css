@@ -9,6 +9,29 @@ html {
   --color-foreground: var(--foreground);
   --font-display: var(--font-clash-display), sans-serif;
   --font-mono: var(--font-geist-mono);
+  --animate-hero-fade-up: hero-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-hero-zoom: hero-zoom 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  @keyframes hero-fade-up {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes hero-zoom {
+    0% {
+      opacity: 0;
+      transform: scale(0.92);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
 }
 
 :root {

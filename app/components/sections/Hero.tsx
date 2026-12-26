@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Arrow from "@/app/components/ui/Arrow";
-
 import SectionFooter from "@/app/components/sections/SectionFooter";
 
 export default function Hero() {
@@ -12,11 +11,11 @@ export default function Hero() {
           <p className="rounded-full bg-[#262422] px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[#F6F2EB]">Desainer Editorial</p>
 
           <h4 className="text-[#262422] mt-14 mb-2">
-            <span className="block md:text-3xl font-semibold leading-tight sm:text-2xl">Halo, saya</span>
+            <span className="opacity-0 animate-hero-fade-up [animation-delay:150ms] block md:text-3xl font-semibold leading-tight sm:text-2xl">Halo, saya</span>
           </h4>
-          <h1 className=" font-display text-[#C86D51] font-bold leading-tight text-6xl sm:text-6xl md:text-8xl lg:text-8xl">AKBAR</h1>
+          <h1 className=" opacity-0 animate-hero-fade-up [animation-delay:200ms] [animation-duration:800ms] font-display text-[#C86D51] font-bold leading-tight text-6xl sm:text-6xl md:text-8xl lg:text-8xl">AKBAR</h1>
 
-          <p className="max-w-xs text-sm text-[#262422] sm:text-base">Desainer Editorial • Digital Artist </p>
+          <p className="opacity-0 animate-hero-fade-up [animation-delay:450ms] [animation-duration:1000ms] max-w-xs text-sm text-[#262422] sm:text-base">Desainer Editorial • Digital Artist </p>
         </div>
 
         {/* Gambar*/}
