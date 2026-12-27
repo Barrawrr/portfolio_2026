@@ -9,15 +9,15 @@ export default function About() {
   return (
     <section id="about" className="scroll-mt-6 px-6 pt-20">
       <div className="mx-auto max-w-6xl">
-        <Reveal direction="up" delay={0} duration={700}>
-          <h2 className=" font-display text-[#C86D51] text-center text-4xl font-bold tracking-wide sm:text-5xl md:text-left">Tentang Saya</h2>
+        <Reveal direction="up" delay={0} duration={2000}>
+          <h2 className=" font-poppins text-[#C86D51] text-center text-3xl font-black tracking-tighter sm:text-5xl md:text-left ">tentang saya</h2>
         </Reveal>
 
         <div className="mt-10 grid items-start gap-24 md:grid-cols-[20rem_1fr]">
           {/* Kolom gambar */}
           <div className="mx-auto w-80 max-w-full overflow-hidden md:mx-0">
-            <Reveal direction="left" delay={0} duration={1000}>
-              <div className="overflow-hidden rounded-lg border-7 border-[#262422] bg-white shadow-[6px_6px_0_0_rgba(30,41,59,0.25)]">
+            <Reveal direction="left" delay={0} duration={3000}>
+              <div className="overflow-hidden rounded-lg p-3 bg-white shadow-[6px_6px_0_0_rgba(30,41,59,0.25)]">
                 <div className="relative aspect-4/5 bg-white ">
                   <Image src="/images/gbk.webp" alt="Aboutsection" fill sizes="256px" className="object-cover object-[70%]" />
                 </div>

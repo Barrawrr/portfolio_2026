@@ -8,7 +8,8 @@ html {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-display: var(--font-clash-display), sans-serif;
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-poppins), sans-serif;
+  --font-montserrat: var(--font-montserrat), sans-serif;
   --animate-hero-fade-up: hero-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   --animate-hero-zoom: hero-zoom 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   @keyframes hero-fade-up {
@@ -32,6 +33,15 @@ html {
       transform: scale(1);
     }
   }
+}
+
+@import "tailwindcss";
+
+@utility stroke-style {
+  -webkit-text-stroke: 10px var(--stroke-color, #ffffff);
+  paint-order: stroke fill;
+  stroke-linejoin: round;
+  filter: drop-shadow(3px 5px 0px rgba(0, 0, 0, 0.22));
 }
 
 :root {

@@ -2,6 +2,20 @@ import "./globals.css";
 import Navbar from "@/app/components/layout/Navbar/Navbar";
 import Footer from "@/app/components/layout/Navbar/Footer";
 import localFont from "next/font/local";
+import { Montserrat } from "next/font/google";
+import { Poppins } from "next/font/google";
+
+// Google font
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "900"],
+  variable: "--font-montserrat",
+});
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "900"],
+  variable: "--font-poppins",
+});
 
 const ClashDisplay = localFont({
   src: [
@@ -14,8 +28,9 @@ const ClashDisplay = localFont({
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="id" className={ClashDisplay.variable}>
-      <body className="min-h-screen bg-editorial-grid text-[#1f2a44] antialiased">
+    <html lang="id" className={`${ClashDisplay.variable} ${montserrat.variable} ${poppins.variable}`}>
+      {/* Tambahkan font-sans di body */}
+      <body className="min-h-screen bg-editorial-grid font-sans text-[#1f2a44] antialiased">
         <Navbar />
         {children}
         <Footer />

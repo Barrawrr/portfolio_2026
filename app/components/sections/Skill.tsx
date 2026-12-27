@@ -43,9 +43,9 @@ export default function Skill() {
   return (
     <section id="skill" className="scroll-mt-6  px-6 pt-20 flex flex-col">
       <div className="mx-auto max-w-6xl">
-        <Reveal direction="up" delay={0} duration={700}>
-          <h2 className="font-display text-3xl font-bold text-[#C86D51] text-center sm:text-5xl md:text-left">
-            Keahlian <span className="text-[#262422]">+</span> Alat
+        <Reveal direction="up" delay={0} duration={2000}>
+          <h2 className="font-poppins text-3xl font-black tracking-tighter text-[#C86D51] text-center sm:text-5xl md:text-left">
+            keahlian <span className="text-[#262422]">+</span> alat
           </h2>
         </Reveal>
 
