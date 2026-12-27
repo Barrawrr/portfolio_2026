@@ -8,8 +8,8 @@ type Direction = "up" | "down" | "left" | "right" | "zoom";
 interface RevealProps {
   children: React.ReactNode;
   direction?: Direction;
-  delay?: number; // dalam milidetik (ms)
-  duration?: number; // dalam milidetik (ms)
+  delay?: number; //  (ms)
+  duration?: number; //  (ms)
   className?: string;
 }
 
@@ -22,10 +22,10 @@ export function Reveal({ children, direction = "up", delay = 0, duration = 700, 
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true);
-          observer.unobserve(entry.target); // Hanya animasi sekali
+          observer.unobserve(entry.target); //
         }
       },
-      { threshold: 0.15 }, // Muncul saat 15% elemen masuk layar
+      { threshold: 0.15 },
     );
 
     if (ref.current) observer.observe(ref.current);
@@ -41,7 +41,6 @@ export function Reveal({ children, direction = "up", delay = 0, duration = 700, 
     zoom: "opacity-0 scale-90",
   };
 
-  // Posisi akhir saat elemen muncul
   const visibleStyles = "opacity-100 translate-y-0 translate-x-0 scale-100";
 
   return (
