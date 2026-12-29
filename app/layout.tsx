@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     url: "https://barr-portfolio-2026.vercel.app/",
     images: [
       {
-        url: "https://barr-portfolio-2026.vercel.app/og-image.jpg",
+        url: "https://barr-portfolio-2026.vercel.app/images/og-image.jpg",
       },
     ],
     type: "website",
