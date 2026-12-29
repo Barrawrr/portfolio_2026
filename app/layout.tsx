@@ -4,6 +4,22 @@ import Footer from "@/app/components/layout/Navbar/Footer";
 import localFont from "next/font/local";
 import { Montserrat } from "next/font/google";
 import { Poppins } from "next/font/google";
+// Meta data
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Barr-Portfolio2026",
+  openGraph: {
+    title: "Barr-Portfolio2026",
+    url: "https://barr-portfolio-2026.vercel.app/",
+    images: [
+      {
+        url: "https://barr-portfolio-2026.vercel.app/og-image.jpg",
+      },
+    ],
+    type: "website",
+  },
+};
 
 // Google font
 const montserrat = Montserrat({
